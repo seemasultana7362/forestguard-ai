@@ -1,0 +1,8 @@
+fastapi
+uvicorn
+numpy
+opencv-python
+rasterio
+matplotlib
+earthengine-api
+geemap
